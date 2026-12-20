@@ -583,6 +583,7 @@
       "@deepseek-ai/dsh-config-editor": ["./packages/boot/config-editor/src"],
       "@deepseek-ai/dsh-credentials": ["./packages/credentials/credentials/src"],
       "@deepseek-ai/dsh-credentials-local": ["./packages/credentials/credentials-local/src"],
+      "@deepseek-ai/dsh-credentials-vault": ["./packages/credentials/credentials-vault/src"],
       "@deepseek-ai/dsh-cua-animations": ["./packages/computer-use/cua-animations/src"],
       "@deepseek-ai/dsh-cua-mcp": ["./packages/computer-use/cua-mcp/src"],
       "@deepseek-ai/dsh-deepseek-auth": ["./packages/account/deepseek-auth/src"],
